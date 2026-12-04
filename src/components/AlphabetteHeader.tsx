@@ -625,7 +625,7 @@ export const AlphabetteHeader: React.FC<AlphabetteHeaderProps> = ({
                 </div>
 
                 <p className="text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
-                  Lancement de l’abonnement payant le <strong>7 mai</strong> : profitez d’un compte
+                  Début de l’abonnement payant le <strong> 7 mai 2027</strong> : profitez d’un compte
                   unique, sans publicité et respectueux de votre vie privée.
                 </p>
 
