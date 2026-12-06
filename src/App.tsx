@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { AlphabetteHeader } from './components/AlphabetteHeader';
+
 import { EditorialWorkshop } from './components/EditorialWorkshop';
 import { NewspaperPreview } from './components/NewspaperPreview';
 import { EditionArchive } from './components/EditionArchive';
@@ -424,20 +424,7 @@ export function App() {
 
   return (
     <div className="min-h-screen flex flex-col bg-[#F8FAFC] dark:bg-[#0B1220] text-[#0F172A] dark:text-[#F1F5F9] transition-colors">
-      <AlphabetteHeader
-        appTitle="La Une de l'Absurde"
-        appSubtitle="LE BAZAR DU JOUR"
-        isDark={isDark}
-        onToggleDark={() => setIsDark((prev) => !prev)}
-        isBigMode={isBigMode}
-        onToggleBigMode={() => setIsBigMode((prev) => !prev)}
-        isSimpleMode={isSimpleMode}
-        onEnableSimpleMode={handleEnableSimpleMode}
-        isSpeaking={isHeaderSpeaking}
-        onToggleReadAloud={handleToggleHeaderReadAloud}
-        onResetHome={handleResetHome}
-        onNotify={showToast}
-      />
+
 
       <main
         className={`app-main-content flex-1 w-full px-4 sm:px-6 lg:px-8 py-6 sm:py-8 ${
